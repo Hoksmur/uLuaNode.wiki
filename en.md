@@ -1,6 +1,6 @@
 uLuaNode has 2 supsystem:<br>
-1. reset parameters and user files
-2. http protocol support
+* reset parameters and user files<br>
+* http protocol support
 
 **reset parameters and user files**
 * init.lua - check at start 'ritual dance' and, if it found, do reset to default settings.
@@ -15,4 +15,4 @@ uLuaNode has 2 supsystem:<br>
 * type(extension).lua - parser for every type file
 * (name).pht, (name).html, (script).lua - web content pages. Every called part should retun desired string
 
-runtime.lua - exmple using
+_runtime.lua_ - exmple using
