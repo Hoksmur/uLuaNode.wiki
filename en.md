@@ -1,4 +1,4 @@
-uLuaNode has 2 supsystem:<br>
+uLuaNode has 2 subsystem:<br>
 * reset parameters and user files<br>
 * http protocol support
 
